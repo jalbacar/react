@@ -1,0 +1,14 @@
+{
+  "name": "cellular-tower-monorepo",
+  "workspaces": [
+    "cellular-tower-map",
+    "backend"
+  ],
+  "private": true,
+  "scripts": {
+    "start:all": "concurrently \"npm run start --workspace=cellular-tower-map\" \"npm run start --workspace=backend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
